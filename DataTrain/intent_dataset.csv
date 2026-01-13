@@ -1,0 +1,67 @@
+sentence,intent
+play shape of you on youtube,youtube-play
+play kesariya on youtube,youtube-play
+play despacito,youtube-play
+I want to watch blinding lights on youtube,youtube-play
+play songs on youtube,youtube-play
+search AI tutorials on YouTube,youtube-search
+search latest music videos on YouTube,youtube-search
+find recipe videos on YouTube,youtube-search
+search funny videos on YouTube,youtube-search
+search coding tutorials on YouTube,youtube-search
+
+
+search AI on Google,google-search
+search latest news on Google,google-search
+search weather updates on Google,google-search
+search Python tutorials on Google,google-search
+search nearest restaurants on Google,google-search
+
+
+open Instagram,instagram-open
+launch Instagram app,instagram-open
+open Instagram stories,instagram-open
+go to Instagram,instagram-open
+
+
+open Facebook,facebook-open
+launch Facebook app,facebook-open
+open Facebook page,facebook-open
+go to Facebook,facebook-open
+
+
+open calculator,calculator-open
+launch calculator app,calculator-open
+start calculator,calculator-open
+open the calculator app,calculator-open
+
+
+what is the weather today,weather-show
+show me the weather,weather-show
+tell me the weather update,weather-show
+
+
+what is the time now,get-time
+tell me the current time,get-time
+current time,get-time
+what's the time,get-time
+
+
+what's today's date,get-date
+tell me the date,get-date
+current date,get-date
+
+
+what day is today,get-day
+which day is it,get-day
+
+
+what month is it,get-month
+which month are we in,get-month
+
+
+who invented you,general
+tell me a fact,general
+what is AI,general
+how does ML work,general
+who created you,general
