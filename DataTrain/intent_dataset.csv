@@ -1,67 +1,944 @@
 sentence,intent
+
+#YOUTUBE PLAY
 play shape of you on youtube,youtube-play
 play kesariya on youtube,youtube-play
-play despacito,youtube-play
-I want to watch blinding lights on youtube,youtube-play
+play despacito on youtube,youtube-play
+play blinding lights on youtube,youtube-play
+play perfect by ed sheeran on youtube,youtube-play
+play believer on youtube,youtube-play
+play cheap thrills on youtube,youtube-play
+play senorita on youtube,youtube-play
+play closer on youtube,youtube-play
+play faded on youtube,youtube-play
+play calm down on youtube,youtube-play
+play attention on youtube,youtube-play
+play let me love you on youtube,youtube-play
+play memories on youtube,youtube-play
+play dance monkey on youtube,youtube-play
+play heat waves on youtube,youtube-play
+play unstoppable on youtube,youtube-play
+play thunder by imagine dragons on youtube,youtube-play
+play enemy song on youtube,youtube-play
+play hindi songs on youtube,youtube-play
+play english songs on youtube,youtube-play
+play punjabi songs on youtube,youtube-play
+play bollywood songs on youtube,youtube-play
+play romantic songs on youtube,youtube-play
+play sad songs on youtube,youtube-play
+play party songs on youtube,youtube-play
+play workout songs on youtube,youtube-play
+play gym music on youtube,youtube-play
+play relaxing music on youtube,youtube-play
+play peaceful music on youtube,youtube-play
+play meditation music on youtube,youtube-play
+play lofi music on youtube,youtube-play
+play chill beats on youtube,youtube-play
+play instrumental music on youtube,youtube-play
+play background music on youtube,youtube-play
+play slow songs on youtube,youtube-play
+play fast songs on youtube,youtube-play
+play trending songs on youtube,youtube-play
+play latest songs on youtube,youtube-play
+play new music on youtube,youtube-play
+play old songs on youtube,youtube-play
+play 90s songs on youtube,youtube-play
+play retro songs on youtube,youtube-play
+i want to watch a video on youtube,youtube-play
+watch videos on youtube,youtube-play
+play a video on youtube,youtube-play
+start a youtube video,youtube-play
+play trending videos on youtube,youtube-play
+play viral videos on youtube,youtube-play
+play short videos on youtube,youtube-play
+play youtube shorts,youtube-play
+play reels on youtube,youtube-play
+play funny videos on youtube,youtube-play
+play comedy videos on youtube,youtube-play
+play prank videos on youtube,youtube-play
+play motivation videos on youtube,youtube-play
+play inspirational videos on youtube,youtube-play
+play tech videos on youtube,youtube-play
+play review videos on youtube,youtube-play
+play unboxing videos on youtube,youtube-play
+play vlog videos on youtube,youtube-play
+play travel vlogs on youtube,youtube-play
+play food videos on youtube,youtube-play
+play recipe videos on youtube,youtube-play
+play cooking videos on youtube,youtube-play
+play workout videos on youtube,youtube-play
+play yoga videos on youtube,youtube-play
+play dance videos on youtube,youtube-play
+play music videos on youtube,youtube-play
+play movie clips on youtube,youtube-play
+play movie scenes on youtube,youtube-play
+play trailers on youtube,youtube-play
+play teaser videos on youtube,youtube-play
+play coding tutorials on youtube,youtube-play
+play python tutorial videos on youtube,youtube-play
+play machine learning videos on youtube,youtube-play
+play ai videos on youtube,youtube-play
+play data science videos on youtube,youtube-play
+play web development videos on youtube,youtube-play
+play javascript videos on youtube,youtube-play
+play react tutorials on youtube,youtube-play
+play java tutorials on youtube,youtube-play
+play c++ videos on youtube,youtube-play
+play interview preparation videos on youtube,youtube-play
+play placement preparation videos on youtube,youtube-play
+play exam preparation videos on youtube,youtube-play
+play college lectures on youtube,youtube-play
+play recorded lectures on youtube,youtube-play
+play study videos on youtube,youtube-play
+play revision videos on youtube,youtube-play
+play explanation videos on youtube,youtube-play
+start playing music on youtube,youtube-play
+start a song on youtube,youtube-play
+start youtube music,youtube-play
+begin playing videos on youtube,youtube-play
+play something on youtube,youtube-play
+play anything on youtube,youtube-play
+play random songs on youtube,youtube-play
+play random videos on youtube,youtube-play
+play my favorite songs on youtube,youtube-play
+play music for me on youtube,youtube-play
+play a nice song on youtube,youtube-play
+play something relaxing on youtube,youtube-play
+play something energetic on youtube,youtube-play
+play something motivational on youtube,youtube-play
+i am bored play something on youtube,youtube-play
+i want to listen to music on youtube,youtube-play
+i want to watch videos on youtube,youtube-play
+can you play a song on youtube,youtube-play
+please play music on youtube,youtube-play
+hey play something on youtube,youtube-play
+play youtube please,youtube-play
+open youtube and play a video,youtube-play
+go to youtube and play music,youtube-play
+launch youtube and play videos,youtube-play
+
+
+
+
+
+
+#YOUTUBE SEARCH
+search ai tutorials on youtube,youtube-search
+search machine learning tutorials on youtube,youtube-search
+search deep learning videos on youtube,youtube-search
+search python tutorials on youtube,youtube-search
+search java tutorials on youtube,youtube-search
+search c++ tutorials on youtube,youtube-search
+search web development tutorials on youtube,youtube-search
+search react tutorials on youtube,youtube-search
+search javascript tutorials on youtube,youtube-search
+search data science tutorials on youtube,youtube-search
+search coding tutorials on youtube,youtube-search
+search programming videos on youtube,youtube-search
+search software engineering tutorials on youtube,youtube-search
+search interview preparation videos on youtube,youtube-search
+search placement preparation videos on youtube,youtube-search
+search latest music videos on youtube,youtube-search
+search trending songs on youtube,youtube-search
+search new songs on youtube,youtube-search
+search hindi music videos on youtube,youtube-search
+search english music videos on youtube,youtube-search
+search bollywood songs on youtube,youtube-search
+search punjabi songs on youtube,youtube-search
+search lofi music videos on youtube,youtube-search
+search remix songs on youtube,youtube-search
+search party songs on youtube,youtube-search
+search workout music videos on youtube,youtube-search
+search romantic songs on youtube,youtube-search
+search sad songs on youtube,youtube-search
+search old songs on youtube,youtube-search
+search 90s songs on youtube,youtube-search
+search recipe videos on youtube,youtube-search
+find cooking videos on youtube,youtube-search
+search food recipes on youtube,youtube-search
+search indian recipes on youtube,youtube-search
+search healthy recipes on youtube,youtube-search
+search quick recipes on youtube,youtube-search
+search breakfast recipes on youtube,youtube-search
+search lunch recipes on youtube,youtube-search
+search dinner recipes on youtube,youtube-search
+search baking videos on youtube,youtube-search
+search cake recipes on youtube,youtube-search
+search street food videos on youtube,youtube-search
+search vegetarian recipes on youtube,youtube-search
+search non veg recipes on youtube,youtube-search
+search funny videos on youtube,youtube-search
+search comedy videos on youtube,youtube-search
+search standup comedy videos on youtube,youtube-search
+search prank videos on youtube,youtube-search
+search meme videos on youtube,youtube-search
+search roast videos on youtube,youtube-search
+search viral videos on youtube,youtube-search
+search trending videos on youtube,youtube-search
+search short videos on youtube,youtube-search
+search youtube shorts on youtube,youtube-search
+search entertainment videos on youtube,youtube-search
+search reaction videos on youtube,youtube-search
+search blooper videos on youtube,youtube-search
+search cartoon videos on youtube,youtube-search
+search workout videos on youtube,youtube-search
+search gym workout videos on youtube,youtube-search
+search home workout videos on youtube,youtube-search
+search yoga videos on youtube,youtube-search
+search meditation videos on youtube,youtube-search
+search weight loss videos on youtube,youtube-search
+search fitness tips on youtube,youtube-search
+search cardio workout videos on youtube,youtube-search
+search abs workout videos on youtube,youtube-search
+search stretching videos on youtube,youtube-search
+search exercise videos on youtube,youtube-search
+search healthy lifestyle videos on youtube,youtube-search
+search tech reviews on youtube,youtube-search
+search mobile reviews on youtube,youtube-search
+search laptop reviews on youtube,youtube-search
+search gadget reviews on youtube,youtube-search
+search smartphone comparison videos on youtube,youtube-search
+search camera reviews on youtube,youtube-search
+search headphone reviews on youtube,youtube-search
+search smartwatch reviews on youtube,youtube-search
+search gaming reviews on youtube,youtube-search
+search pc build videos on youtube,youtube-search
+search tech news videos on youtube,youtube-search
+search unboxing videos on youtube,youtube-search
+search study material on youtube,youtube-search
+search exam preparation videos on youtube,youtube-search
+search gate preparation videos on youtube,youtube-search
+search upsc preparation videos on youtube,youtube-search
+search jee preparation videos on youtube,youtube-search
+search competitive exam videos on youtube,youtube-search
+search resume tips on youtube,youtube-search
+search interview tips on youtube,youtube-search
+search aptitude videos on youtube,youtube-search
+search reasoning videos on youtube,youtube-search
+search placement guidance videos on youtube,youtube-search
+search career guidance videos on youtube,youtube-search
+can you search ai tutorials on youtube,youtube-search
+please search coding tutorials on youtube,youtube-search
+search something on youtube for me,youtube-search
+find videos related to machine learning on youtube,youtube-search
+look for python tutorials on youtube,youtube-search
+look for data science videos on youtube,youtube-search
+show me ai videos on youtube,youtube-search
+show me cooking videos on youtube,youtube-search
+browse funny videos on youtube,youtube-search
+browse tech videos on youtube,youtube-search
+get results for workout videos on youtube,youtube-search
+get results for interview preparation on youtube,youtube-search
+
+
+
+
+
+
+#GOOGLE SEARCH
+search ai on google,google-search
+search artificial intelligence on google,google-search
+search machine learning on google,google-search
+search deep learning on google,google-search
+search data science on google,google-search
+search python tutorials on google,google-search
+search java tutorials on google,google-search
+search c++ tutorials on google,google-search
+search web development tutorials on google,google-search
+search react tutorials on google,google-search
+search javascript tutorials on google,google-search
+search programming questions on google,google-search
+search coding interview questions on google,google-search
+search software engineering topics on google,google-search
+search latest news on google,google-search
+search breaking news on google,google-search
+search current affairs on google,google-search
+search todays headlines on google,google-search
+search world news on google,google-search
+search india news on google,google-search
+search technology news on google,google-search
+search business news on google,google-search
+search sports news on google,google-search
+search stock market news on google,google-search
+search crypto news on google,google-search
+search political news on google,google-search
+search economic news on google,google-search
+search weather updates on google,google-search
+search todays weather on google,google-search
+search current weather in delhi on google,google-search
+search weather forecast on google,google-search
+search weekly weather report on google,google-search
+search temperature today on google,google-search
+search rain forecast on google,google-search
+search weather news on google,google-search
+search travel places on google,google-search
+search tourist places on google,google-search
+search places to visit near me on google,google-search
+search best travel destinations on google,google-search
+search hill stations in india on google,google-search
+search beach destinations on google,google-search
+search weekend trip places on google,google-search
+search famous places in india on google,google-search
+search international travel places on google,google-search
+search nearest restaurants on google,google-search
+search best restaurants near me on google,google-search
+search food places near me on google,google-search
+search cafes near me on google,google-search
+search street food near me on google,google-search
+search vegetarian restaurants near me on google,google-search
+search non veg restaurants near me on google,google-search
+search best pizza places near me on google,google-search
+search exam syllabus on google,google-search
+search college rankings on google,google-search
+search best engineering colleges on google,google-search
+search university rankings on google,google-search
+search competitive exam syllabus on google,google-search
+search gate syllabus on google,google-search
+search upsc syllabus on google,google-search
+search jee syllabus on google,google-search
+search study material on google,google-search
+search online courses on google,google-search
+search free learning resources on google,google-search
+search placement preparation material on google,google-search
+search software jobs on google,google-search
+search it jobs on google,google-search
+search fresher jobs on google,google-search
+search internship opportunities on google,google-search
+search work from home jobs on google,google-search
+search remote jobs on google,google-search
+search government jobs on google,google-search
+search private jobs on google,google-search
+search job vacancies near me on google,google-search
+search company openings on google,google-search
+search best laptop under 50000 on google,google-search
+search best mobile phones on google,google-search
+search latest smartphones on google,google-search
+search gaming laptops on google,google-search
+search budget laptops on google,google-search
+search best headphones on google,google-search
+search best smartwatch on google,google-search
+search gadget reviews on google,google-search
+search product comparisons on google,google-search
+search health tips on google,google-search
+search fitness tips on google,google-search
+search weight loss tips on google,google-search
+search healthy diet tips on google,google-search
+search yoga benefits on google,google-search
+search meditation techniques on google,google-search
+search mental health tips on google,google-search
+search home workout plans on google,google-search
+can you search ai on google,google-search
+please search latest news on google,google-search
+find python tutorials on google,google-search
+look up machine learning topics on google,google-search
+show me current affairs on google,google-search
+browse travel places on google,google-search
+get information about stock market on google,google-search
+check weather updates on google,google-search
+search something for me on google,google-search
+
+
+
+
+
+
+#INSTAGRAM
+open instagram,instagram-open
+launch instagram,instagram-open
+start instagram,instagram-open
+go to instagram,instagram-open
+open the instagram app,instagram-open
+launch the instagram app,instagram-open
+start the instagram app,instagram-open
+take me to instagram,instagram-open
+open my instagram,instagram-open
+open my instagram account,instagram-open
+open insta,instagram-open
+launch insta,instagram-open
+start insta,instagram-open
+go to insta,instagram-open
+take me to insta,instagram-open
+open my insta,instagram-open
+open instagram please,instagram-open
+can you open instagram,instagram-open
+please open instagram,instagram-open
+open instagram for me,instagram-open
+open instagram stories,instagram-open
+open stories on instagram,instagram-open
+show instagram stories,instagram-open
+open my instagram stories,instagram-open
+open instagram reels,instagram-open
+show instagram reels,instagram-open
+open reels on instagram,instagram-open
+open instagram feed,instagram-open
+show instagram feed,instagram-open
+take me to instagram feed,instagram-open
+hey open instagram,instagram-open
+nova open instagram,instagram-open
+assistant open instagram,instagram-open
+please take me to instagram,instagram-open
+can you take me to instagram,instagram-open
+open instagram now,instagram-open
+launch instagram now,instagram-open
+start instagram now,instagram-open
+open instagram application,instagram-open
+launch instagram application,instagram-open
+start instagram application,instagram-open
+open instagram software,instagram-open
+open social media instagram,instagram-open
+open social app instagram,instagram-open
+open my instagram profile,instagram-open
+open my instagram page,instagram-open
+go to my instagram profile,instagram-open
+open instagram profile,instagram-open
+take me to my instagram account,instagram-open
+i want to open instagram,instagram-open
+i need to open instagram,instagram-open
+i want to check instagram,instagram-open
+i want to go to instagram,instagram-open
+let me open instagram,instagram-open
+help me open instagram,instagram-open
+instagram open,instagram-open
+open insta app,instagram-open
+instagram app open,instagram-open
+launch insta app,instagram-open
+start insta app,instagram-open
+
+
+
+
+
+#FACEBOOK
+open facebook,facebook-open
+launch facebook,facebook-open
+start facebook,facebook-open
+go to facebook,facebook-open
+open the facebook app,facebook-open
+launch the facebook app,facebook-open
+start the facebook app,facebook-open
+take me to facebook,facebook-open
+open my facebook,facebook-open
+open my facebook account,facebook-open
+open fb,facebook-open
+launch fb,facebook-open
+start fb,facebook-open
+go to fb,facebook-open
+take me to fb,facebook-open
+open my fb,facebook-open
+open facebook please,facebook-open
+can you open facebook,facebook-open
+please open facebook,facebook-open
+open facebook for me,facebook-open
+open facebook page,facebook-open
+open my facebook page,facebook-open
+open facebook profile,facebook-open
+open my facebook profile,facebook-open
+open facebook feed,facebook-open
+show facebook feed,facebook-open
+take me to facebook feed,facebook-open
+open home page of facebook,facebook-open
+hey open facebook,facebook-open
+nova open facebook,facebook-open
+assistant open facebook,facebook-open
+please take me to facebook,facebook-open
+can you take me to facebook,facebook-open
+open facebook now,facebook-open
+launch facebook now,facebook-open
+start facebook now,facebook-open
+open facebook application,facebook-open
+launch facebook application,facebook-open
+start facebook application,facebook-open
+open social media facebook,facebook-open
+open social app facebook,facebook-open
+open my facebook profile,facebook-open
+open my facebook account page,facebook-open
+go to my facebook profile,facebook-open
+take me to my facebook account,facebook-open
+i want to open facebook,facebook-open
+i need to open facebook,facebook-open
+i want to check facebook,facebook-open
+i want to go to facebook,facebook-open
+help me open facebook,facebook-open
+let me open facebook,facebook-open
+i want to open facebook,facebook-open
+i need to open facebook,facebook-open
+i want to check facebook,facebook-open
+i want to go to facebook,facebook-open
+help me open facebook,facebook-open
+let me open facebook,facebook-open
+facebook open,facebook-open
+fb open,facebook-open
+open fb app,facebook-open
+launch fb app,facebook-open
+start fb app,facebook-open
+
+
+
+
+
+
+#CALCULATOR
+open calculator,calculator-open
+launch calculator,calculator-open
+start calculator,calculator-open
+open the calculator,calculator-open
+open the calculator app,calculator-open
+launch the calculator app,calculator-open
+start the calculator app,calculator-open
+take me to calculator,calculator-open
+open calc,calculator-open
+launch calc,calculator-open
+start calc,calculator-open
+open calc app,calculator-open
+launch calc app,calculator-open
+start calc app,calculator-open
+calc open,calculator-open
+hey open calculator,calculator-open
+nova open calculator,calculator-open
+assistant open calculator,calculator-open
+please open calculator,calculator-open
+can you open calculator,calculator-open
+open calculator for me,calculator-open
+open calculator now,calculator-open
+launch calculator now,calculator-open
+i want to open calculator,calculator-open
+i need to open calculator,calculator-open
+i want to use calculator,calculator-open
+i need calculator,calculator-open
+let me open calculator,calculator-open
+help me open calculator,calculator-open
+open calculator application,calculator-open
+launch calculator application,calculator-open
+start calculator application,calculator-open
+open system calculator,calculator-open
+open default calculator,calculator-open
+open calculator please,calculator-open
+please start calculator,calculator-open
+please launch calculator,calculator-open
+could you open calculator,calculator-open
+calculator open,calculator-open
+calculator app open,calculator-open
+calc open,calculator-open
+calc app open,calculator-open
+
+
+
+
+
+
+#WEATHER
+what is the weather today,weather-show
+what's the weather today,weather-show
+what is the weather now,weather-show
+what's the weather now,weather-show
+how is the weather today,weather-show
+how is the weather now,weather-show
+tell me the weather,weather-show
+show me the weather,weather-show
+tell me the weather update,weather-show
+current weather update,weather-show
+weather update please,weather-show
+give me the weather update,weather-show
+share the weather update,weather-show
+weather status now,weather-show
+hows the weather today,weather-show
+hows the weather now,weather-show
+is it hot today,weather-show
+is it cold today,weather-show
+is it raining today,weather-show
+what kind of weather is it today,weather-show
+hey whats the weather today,weather-show
+nova whats the weather today,weather-show
+assistant tell me the weather,weather-show
+can you tell me the weather,weather-show
+please tell me the weather,weather-show
+check the weather for me,weather-show
+could you tell me the weather,weather-show
+can you show me the weather,weather-show
+please show me todays weather,weather-show
+would you tell me the weather update,weather-show
+weather today,weather-show
+weather now,weather-show
+todays weather,weather-show
+current weather,weather-show
+weather update,weather-show
+
+
+
+
+
+
+#TIME
+what is the time now,get-time
+what's the time,get-time
+tell me the current time,get-time
+tell me time,get-time
+current time,get-time
+time please,get-time
+show me the time,get-time
+can you tell me the time,get-time
+hey what time is it,get-time
+hey assistant what time is it,get-time
+what is the current time,get-time
+tell me what time it is,get-time
+can you tell me the current time,get-time
+show me the current time,get-time
+please tell me the time,get-time
+could you tell me the time,get-time
+please show me the time,get-time
+would you tell me the time,get-time
+can you show me the time,get-time
+time now,get-time
+current time now,get-time
+tell time,get-time
+show time,get-time
+get time,get-time
+nova what time is it,get-time
+assistant what is the time,get-time
+hey nova tell me the time,get-time
+hey assistant tell me the current time,get-time
+what time is it now,get-time
+can you tell me the time now,get-time
+what’s the exact time,get-time
+tell me the time right now,get-time
+show me the exact time,get-time
+time,get-time
+current time,get-time
+what’s the time,get-time
+get current time,get-time
+
+
+
+
+
+
+#DATE
+what's today's date,get-date
+tell me the date,get-date
+current date,get-date
+what date is today,get-date
+show today's date,get-date
+today's date please,get-date
+hey what is today's date,get-date
+hey assistant what is the date,get-date
+can you tell me today's date,get-date
+please tell me today's date,get-date
+show me the current date,get-date
+what is the current date,get-date
+could you tell me today's date,get-date
+please show me today's date,get-date
+would you tell me the date,get-date
+can you show me the date,get-date
+tell me the date please,get-date
+today's date,get-date
+current date,get-date
+show date,get-date
+get today's date,get-date
+date now,get-date
+nova what's the date today,get-date
+assistant tell me today's date,get-date
+hey nova what date is it,get-date
+hey assistant show me today's date,get-date
+what day of the month is it,get-date
+tell me the exact date,get-date
+show me the date today,get-date
+what is the date right now,get-date
+
+
+
+
+
+
+#DAY 
+what day is today,get-day
+which day is it,get-day
+tell me today's day,get-day
+current day,get-day
+what day is it today,get-day
+hey what day is it,get-day
+hey assistant what day is it,get-day
+can you tell me what day it is,get-day
+please tell me today's day,get-day
+what day is today please,get-day
+what day of the week is it,get-day
+could you tell me today's day,get-day
+please show me today's day,get-day
+would you tell me the day,get-day
+can you show me what day it is,get-day
+tell me the day please,get-day
+today,get-day
+current day,get-day
+show day,get-day
+day now,get-day
+day today,get-day
+nova what day is it,get-day
+assistant tell me today's day,get-day
+hey nova what day is today,get-day
+hey assistant show me the day,get-day
+what weekday is it,get-day
+which weekday is it today,get-day
+tell me the weekday,get-day
+show me the weekday,get-day
+what day of the week is today,get-day
+
+
+
+
+
+
+#MONTH
+what month is it,get-month
+which month is going,get month
+which month are we in,get-month
+tell me the current month,get-month
+current month,get-month
+what is this month,get-month
+hey what month is it,get-month
+hey assistant what month is it,get-month
+can you tell me the current month,get-month
+please tell me the current month,get-month
+which month is it now,get-month
+what month is this,get-month
+could you tell me the current month,get-month
+please show me the month,get-month
+would you tell me the month,get-month
+can you show me what month it is,get-month
+tell me the month please,get-month
+month now,get-month
+current month,get-month
+show month,get-month
+month,get-month
+nova what month is it,get-month
+assistant tell me the current month,get-month
+hey nova what month are we in,get-month
+hey assistant show me the month,get-month
+what is the name of this month,get-month
+tell me which month it is,get-month
+show me the current month,get-month
+which month are we in now,get-month
+
+
+
+
+
+
+#GENERAL
+who invented you,general
+who created you,general
+who made you,general
+who is your creator,general
+who is your inventor,general
+who programmed you,general
+who developed you,general
+tell me who made you,general
+tell me who invented you,general
+who designed you,general
+who built you,general
+can you tell me who created you,general
+i want to know who made you,general
+who is responsible for you,general
+what is ai,general
+what is artificial intelligence,general
+explain ai,general
+what is machine learning,general
+explain machine learning,general
+what is deep learning,general
+explain deep learning,general
+tell me about ai,general
+tell me about machine learning,general
+how does artificial intelligence work,general
+how does machine learning work,general
+what is neural network,general
+explain neural networks,general
+what is natural language processing,general
+tell me about nlp,general
+what is computer vision,general
+tell me about deep learning algorithms,general
+how does supervised learning work,general
+how does unsupervised learning work,general
+what are ai applications,general
+tell me a fact,general
+tell me something interesting,general
+give me a fun fact,general
+share an interesting fact,general
+i want to know a random fact,general
+can you tell me something interesting,general
+tell me something fun,general
+give me an interesting fact,general
+share a random fact,general
+tell me a science fact,general
+tell me a history fact,general
+tell me an amazing fact,general
+give me a fact about space,general
+give me a fact about animals,general
+what is your name,general
+how are you,general
+how are you doing,general
+what can you do,general
+what are your features,general
+do you have a name,general
+who are you,general
+where do you live,general
+how old are you,general
+tell me about yourself,general
+introduce yourself,general
+what is your purpose,general
+what is your job,general
+what are you,general
+what is blockchain,general
+explain blockchain,general
+what is cryptocurrency,general
+tell me about bitcoin,general
+what is cloud computing,general
+explain cloud computing,general
+what is internet of things,general
+tell me about iot,general
+what is quantum computing,general
+explain quantum computing,general
+tell me about technology,general
+what is data science,general
+explain data science,general
+what is python programming,general
+what is web development,general
+what is the tallest building,general
+who is the richest person,general
+tell me about elon musk,general
+tell me about india,general
+what is the population of india,general
+what is the speed of light,general
+tell me about space,general
+what is the universe,general
+tell me about mars,general
+how big is the earth,general
+who discovered gravity,general
+who invented the telephone,general
+when was python created,general
+what is machine intelligence,general
+tell me about solar system,general
+
+
+
+
+#Random
+
+sentence,intent
+play shape of you on youtube,youtube-play
+play kesariya on youtube,youtube-play
+i want to watch blinding lights on youtube,youtube-play
 play songs on youtube,youtube-play
-search AI tutorials on YouTube,youtube-search
-search latest music videos on YouTube,youtube-search
-find recipe videos on YouTube,youtube-search
-search funny videos on YouTube,youtube-search
-search coding tutorials on YouTube,youtube-search
+play a song on youtube,youtube-play
+play music from youtube,youtube-play
+play latest song on youtube,youtube-play
+play hindi songs on youtube,youtube-play
+play english songs on youtube,youtube-play
+play lofi music on youtube,youtube-play
+play relaxing music on youtube,youtube-play
+play motivational videos on youtube,youtube-play
+play coding videos on youtube,youtube-play
+play shorts on youtube,youtube-play
 
+search AI tutorials on youtube,youtube-search
+search latest music videos on youtube,youtube-search
+find recipe videos on youtube,youtube-search
+search funny videos on youtube,youtube-search
+search coding tutorials on youtube,youtube-search
+search cricket highlights on youtube,youtube-search
+search movie trailers on youtube,youtube-search
+search tech reviews on youtube,youtube-search
+find vlog videos on youtube,youtube-search
+search comedy videos on youtube,youtube-search
+search workout videos on youtube,youtube-search
+search dance videos on youtube,youtube-search
+search study material on youtube,youtube-search
+search interview preparation videos on youtube,youtube-search
 
-search AI on Google,google-search
-search latest news on Google,google-search
-search weather updates on Google,google-search
-search Python tutorials on Google,google-search
-search nearest restaurants on Google,google-search
+search AI on google,google-search
+search latest news on google,google-search
+search weather updates on google,google-search
+search python tutorials on google,google-search
+search nearest restaurants on google,google-search
+search best laptop under 50000 on google,google-search
+search current affairs on google,google-search
+search exam syllabus on google,google-search
+search college rankings on google,google-search
+search software jobs on google,google-search
+search travel places on google,google-search
+search health tips on google,google-search
+search stock market news on google,google-search
+search programming questions on google,google-search
 
+open instagram,instagram-open
+launch instagram app,instagram-open
+go to instagram,instagram-open
+open instagram stories,instagram-open
+open my instagram account,instagram-open
+start instagram,instagram-open
+open instagram reels,instagram-open
+take me to instagram,instagram-open
+open insta,instagram-open
 
-open Instagram,instagram-open
-launch Instagram app,instagram-open
-open Instagram stories,instagram-open
-go to Instagram,instagram-open
-
-
-open Facebook,facebook-open
-launch Facebook app,facebook-open
-open Facebook page,facebook-open
-go to Facebook,facebook-open
-
+open facebook,facebook-open
+launch facebook app,facebook-open
+go to facebook,facebook-open
+open facebook page,facebook-open
+open my facebook account,facebook-open
+start facebook,facebook-open
+take me to facebook,facebook-open
+open fb,facebook-open
 
 open calculator,calculator-open
 launch calculator app,calculator-open
 start calculator,calculator-open
 open the calculator app,calculator-open
-
+open calc,calculator-open
+start calc app,calculator-open
+launch calculator,calculator-open
+open calculator please,calculator-open
 
 what is the weather today,weather-show
 show me the weather,weather-show
 tell me the weather update,weather-show
-
+what's the weather now,weather-show
+weather report please,weather-show
+how is the weather today,weather-show
+tell me today's weather,weather-show
+current weather update,weather-show
 
 what is the time now,get-time
 tell me the current time,get-time
 current time,get-time
 what's the time,get-time
-
+time please,get-time
+can you tell me the time,get-time
+show me the time,get-time
 
 what's today's date,get-date
 tell me the date,get-date
 current date,get-date
-
+what date is today,get-date
+show today's date,get-date
+today's date please,get-date
 
 what day is today,get-day
 which day is it,get-day
-
+tell me today's day,get-day
+current day,get-day
+what day is it today,get-day
 
 what month is it,get-month
 which month are we in,get-month
-
+tell me the current month,get-month
+current month,get-month
+what is this month,get-month
 
 who invented you,general
-tell me a fact,general
-what is AI,general
-how does ML work,general
 who created you,general
+tell me a fact,general
+tell me something interesting,general
+what is ai,general
+what is artificial intelligence,general
+how does machine learning work,general
+explain ml,general
+explain ai,general
+tell me about technology,general
+

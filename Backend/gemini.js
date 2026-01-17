@@ -104,7 +104,9 @@ const gemeniResponse = async (command,assistantName,userName) => {
 
         User Intent:- ${intentResult.intent}
 
+
         Important:
+        - "general": if it's a factual or informational question. If someone asks a question and you already know the answer, also keep it under General and give a short answer.
             - If someone asks who invented you, respond with ${userName}.
             - Only respond with the JSON object , nothing else.
 

@@ -12,16 +12,29 @@ from sklearn.metrics import accuracy_score, classification_report
 # Clean text function
 # ---------------------------
 def clean_text(text):
-    text = text.lower()
+    if pd.isna(text):  # handle NaN
+        return ""
+    text = str(text).lower()
     text = re.sub(r"[^a-zA-Z0-9 ]", "", text)
-    return text
+    return text.strip()
 
 # ---------------------------
 # Load dataset
 # ---------------------------
 data = pd.read_csv("intent_dataset.csv")
+
+# Drop rows where intent is NaN
+data = data.dropna(subset=["intent"])
+
+# Clean sentence column
 data["sentence"] = data["sentence"].apply(clean_text)
 
+# Optional: drop empty sentences
+data = data[data["sentence"] != ""]
+
+# ---------------------------
+# Prepare X and y
+# ---------------------------
 X = data["sentence"]
 y = data["intent"]
 
@@ -49,7 +62,6 @@ model.fit(X_train, y_train)
 # Evaluate model
 # ---------------------------
 y_pred = model.predict(X_test)
-
 print("Accuracy:", accuracy_score(y_test, y_pred))
 print(classification_report(y_test, y_pred))
 
@@ -57,5 +69,4 @@ print(classification_report(y_test, y_pred))
 # Save trained model
 # ---------------------------
 joblib.dump(model, "intent_model.pkl")
-
 print("Model saved as intent_model.pkl")

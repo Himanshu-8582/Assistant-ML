@@ -46,9 +46,11 @@ export const askToAssistant = async (req, res) => {
         
         const user = await User.findById(req.userId);
         // console.log("User found:", user?._id);
-
+        user.history.push(command);
+        await user.save();
 
         const userName = user.name;
+
         const assistantName = user.assistantName;
         // console.log("UserName:", userName, "AssistantName:", assistantName);
 
