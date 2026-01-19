@@ -1,6 +1,4 @@
 sentence,intent
-
-#YOUTUBE PLAY
 play shape of you on youtube,youtube-play
 play kesariya on youtube,youtube-play
 play despacito on youtube,youtube-play
@@ -116,13 +114,6 @@ play youtube please,youtube-play
 open youtube and play a video,youtube-play
 go to youtube and play music,youtube-play
 launch youtube and play videos,youtube-play
-
-
-
-
-
-
-#YOUTUBE SEARCH
 search ai tutorials on youtube,youtube-search
 search machine learning tutorials on youtube,youtube-search
 search deep learning videos on youtube,youtube-search
@@ -231,11 +222,6 @@ get results for workout videos on youtube,youtube-search
 get results for interview preparation on youtube,youtube-search
 
 
-
-
-
-
-#GOOGLE SEARCH
 search ai on google,google-search
 search artificial intelligence on google,google-search
 search machine learning on google,google-search
@@ -339,10 +325,6 @@ search something for me on google,google-search
 
 
 
-
-
-
-#INSTAGRAM
 open instagram,instagram-open
 launch instagram,instagram-open
 start instagram,instagram-open
@@ -407,8 +389,6 @@ start insta app,instagram-open
 
 
 
-
-#FACEBOOK
 open facebook,facebook-open
 launch facebook,facebook-open
 start facebook,facebook-open
@@ -460,12 +440,6 @@ i want to check facebook,facebook-open
 i want to go to facebook,facebook-open
 help me open facebook,facebook-open
 let me open facebook,facebook-open
-i want to open facebook,facebook-open
-i need to open facebook,facebook-open
-i want to check facebook,facebook-open
-i want to go to facebook,facebook-open
-help me open facebook,facebook-open
-let me open facebook,facebook-open
 facebook open,facebook-open
 fb open,facebook-open
 open fb app,facebook-open
@@ -475,9 +449,6 @@ start fb app,facebook-open
 
 
 
-
-
-#CALCULATOR
 open calculator,calculator-open
 launch calculator,calculator-open
 start calculator,calculator-open
@@ -523,10 +494,6 @@ calc app open,calculator-open
 
 
 
-
-
-
-#WEATHER
 what is the weather today,weather-show
 what's the weather today,weather-show
 what is the weather now,weather-show
@@ -564,11 +531,6 @@ current weather,weather-show
 weather update,weather-show
 
 
-
-
-
-
-#TIME
 what is the time now,get-time
 what's the time,get-time
 tell me the current time,get-time
@@ -599,20 +561,16 @@ hey nova tell me the time,get-time
 hey assistant tell me the current time,get-time
 what time is it now,get-time
 can you tell me the time now,get-time
-what’s the exact time,get-time
+what's the exact time,get-time
 tell me the time right now,get-time
 show me the exact time,get-time
 time,get-time
 current time,get-time
-what’s the time,get-time
+what's the time,get-time
 get current time,get-time
 
 
 
-
-
-
-#DATE
 what's today's date,get-date
 tell me the date,get-date
 current date,get-date
@@ -646,10 +604,6 @@ what is the date right now,get-date
 
 
 
-
-
-
-#DAY 
 what day is today,get-day
 which day is it,get-day
 tell me today's day,get-day
@@ -683,12 +637,8 @@ what day of the week is today,get-day
 
 
 
-
-
-
-#MONTH
 what month is it,get-month
-which month is going,get month
+which month is going,get-month
 which month are we in,get-month
 tell me the current month,get-month
 current month,get-month
@@ -718,11 +668,6 @@ show me the current month,get-month
 which month are we in now,get-month
 
 
-
-
-
-
-#GENERAL
 who invented you,general
 who created you,general
 who made you,general
@@ -819,126 +764,678 @@ tell me about solar system,general
 
 
 
-#Random
-
+//Hinglish
 sentence,intent
-play shape of you on youtube,youtube-play
-play kesariya on youtube,youtube-play
-i want to watch blinding lights on youtube,youtube-play
-play songs on youtube,youtube-play
-play a song on youtube,youtube-play
-play music from youtube,youtube-play
-play latest song on youtube,youtube-play
-play hindi songs on youtube,youtube-play
-play english songs on youtube,youtube-play
-play lofi music on youtube,youtube-play
-play relaxing music on youtube,youtube-play
-play motivational videos on youtube,youtube-play
-play coding videos on youtube,youtube-play
-play shorts on youtube,youtube-play
-
-search AI tutorials on youtube,youtube-search
-search latest music videos on youtube,youtube-search
-find recipe videos on youtube,youtube-search
-search funny videos on youtube,youtube-search
-search coding tutorials on youtube,youtube-search
-search cricket highlights on youtube,youtube-search
-search movie trailers on youtube,youtube-search
-search tech reviews on youtube,youtube-search
-find vlog videos on youtube,youtube-search
-search comedy videos on youtube,youtube-search
-search workout videos on youtube,youtube-search
-search dance videos on youtube,youtube-search
-search study material on youtube,youtube-search
-search interview preparation videos on youtube,youtube-search
-
-search AI on google,google-search
-search latest news on google,google-search
-search weather updates on google,google-search
-search python tutorials on google,google-search
-search nearest restaurants on google,google-search
-search best laptop under 50000 on google,google-search
-search current affairs on google,google-search
-search exam syllabus on google,google-search
-search college rankings on google,google-search
-search software jobs on google,google-search
-search travel places on google,google-search
-search health tips on google,google-search
-search stock market news on google,google-search
-search programming questions on google,google-search
-
-open instagram,instagram-open
-launch instagram app,instagram-open
-go to instagram,instagram-open
-open instagram stories,instagram-open
-open my instagram account,instagram-open
-start instagram,instagram-open
-open instagram reels,instagram-open
-take me to instagram,instagram-open
-open insta,instagram-open
-
-open facebook,facebook-open
-launch facebook app,facebook-open
-go to facebook,facebook-open
-open facebook page,facebook-open
-open my facebook account,facebook-open
-start facebook,facebook-open
-take me to facebook,facebook-open
-open fb,facebook-open
-
-open calculator,calculator-open
-launch calculator app,calculator-open
-start calculator,calculator-open
-open the calculator app,calculator-open
-open calc,calculator-open
-start calc app,calculator-open
-launch calculator,calculator-open
-open calculator please,calculator-open
-
-what is the weather today,weather-show
-show me the weather,weather-show
-tell me the weather update,weather-show
-what's the weather now,weather-show
-weather report please,weather-show
-how is the weather today,weather-show
-tell me today's weather,weather-show
-current weather update,weather-show
-
-what is the time now,get-time
-tell me the current time,get-time
+shape of you youtube pe bajao,youtube-play
+kesariya gaana chalao youtube par,youtube-play
+despacito sunao youtube pe,youtube-play
+blinding lights lagao youtube par,youtube-play
+ed sheeran ka perfect gaana play karo,youtube-play
+believer song sunao,youtube-play
+cheap thrills bajao youtube pe,youtube-play
+senorita gaana chalao,youtube-play
+closer play karo youtube par,youtube-play
+faded sunao youtube pe,youtube-play
+calm down gaana lagao,youtube-play
+attention song chalao,youtube-play
+let me love you bajao,youtube-play
+memories sunao youtube pe,youtube-play
+dance monkey play karo,youtube-play
+heat waves gaana lagao,youtube-play
+unstoppable sunao,youtube-play
+imagine dragons ka thunder song chalao,youtube-play
+enemy song play karo,youtube-play
+hindi gaane sunao youtube pe,youtube-play
+english songs lagao,youtube-play
+punjabi gaane bajao,youtube-play
+bollywood ke gaane chalao,youtube-play
+romantic songs sunao,youtube-play
+sad gaane play karo,youtube-play
+party songs lagao youtube par,youtube-play
+workout ke gaane sunao,youtube-play
+gym music bajao,youtube-play
+relaxing music chalao,youtube-play
+peaceful music sunao,youtube-play
+meditation music play karo,youtube-play
+lofi music lagao,youtube-play
+chill beats sunao,youtube-play
+instrumental music bajao,youtube-play
+background music chalao,youtube-play
+slow gaane sunao,youtube-play
+fast songs play karo,youtube-play
+trending songs lagao,youtube-play
+latest gaane sunao,youtube-play
+new music bajao,youtube-play
+old songs chalao,youtube-play
+90s ke gaane sunao,youtube-play
+retro songs play karo,youtube-play
+main youtube pe video dekhna chahta hu,youtube-play
+youtube pe videos dekho,youtube-play
+youtube par video play karo,youtube-play
+youtube video shuru karo,youtube-play
+trending videos play karo,youtube-play
+viral videos dekho youtube pe,youtube-play
+short videos chalao,youtube-play
+youtube shorts dikhao,youtube-play
+reels play karo,youtube-play
+funny videos dekho,youtube-play
+comedy videos sunao,youtube-play
+prank videos dekho,youtube-play
+motivation videos dikhao,youtube-play
+inspirational videos dekho,youtube-play
+tech videos sunao,youtube-play
+review videos dekho,youtube-play
+unboxing videos dikhao,youtube-play
+vlog videos dekho,youtube-play
+travel vlogs sunao,youtube-play
+food videos dekho,youtube-play
+recipe videos dikhao,youtube-play
+cooking videos dekho,youtube-play
+workout videos sunao,youtube-play
+yoga videos dekho,youtube-play
+dance videos dikhao,youtube-play
+music videos dekho,youtube-play
+movie clips sunao,youtube-play
+movie scenes dekho,youtube-play
+trailers dikhao,youtube-play
+teaser videos dekho,youtube-play
+coding tutorials sunao,youtube-play
+python tutorial videos dekho,youtube-play
+machine learning videos sunao,youtube-play
+ai videos dekho,youtube-play
+data science videos sunao,youtube-play
+web development videos dekho,youtube-play
+javascript videos sunao,youtube-play
+react tutorials dekho,youtube-play
+java tutorials sunao,youtube-play
+c++ videos dekho,youtube-play
+interview preparation videos sunao,youtube-play
+placement preparation videos dekho,youtube-play
+exam preparation videos sunao,youtube-play
+college lectures dekho,youtube-play
+recorded lectures sunao,youtube-play
+study videos dekho,youtube-play
+revision videos sunao,youtube-play
+explanation videos dekho,youtube-play
+youtube pe music shuru karo,youtube-play
+youtube pe gaana start karo,youtube-play
+youtube music chalao,youtube-play
+youtube pe videos play karna shuru karo,youtube-play
+youtube pe kuch play karo,youtube-play
+youtube pe kuch bhi chalao,youtube-play
+random songs sunao,youtube-play
+random videos dekho,youtube-play
+mere favorite gaane play karo,youtube-play
+mere liye music sunao,youtube-play
+ek accha gaana chalao,youtube-play
+kuch relaxing play karo,youtube-play
+kuch energetic sunao,youtube-play
+kuch motivational dekho,youtube-play
+main bored hu kuch play karo,youtube-play
+main youtube pe music sunna chahta hu,youtube-play
+main youtube pe videos dekhna chahta hu,youtube-play
+kya tum youtube pe gaana play kar sakte ho,youtube-play
+please youtube pe music play karo,youtube-play
+arey youtube pe kuch play karo,youtube-play
+youtube please play karo,youtube-play
+youtube kholo aur video play karo,youtube-play
+youtube pe jaao aur music chalao,youtube-play
+youtube launch karo aur videos dikhao,youtube-play
+youtube pe ai tutorials search karo,youtube-search
+youtube par machine learning tutorials dhundho,youtube-search
+youtube pe deep learning videos khojo,youtube-search
+youtube par python tutorials search karo,youtube-search
+youtube pe java tutorials dhundho,youtube-search
+youtube par c++ tutorials khojo,youtube-search
+youtube pe web development tutorials search karo,youtube-search
+youtube par react tutorials dhundho,youtube-search
+youtube pe javascript tutorials khojo,youtube-search
+youtube par data science tutorials search karo,youtube-search
+youtube pe coding tutorials dhundho,youtube-search
+youtube par programming videos khojo,youtube-search
+youtube pe software engineering tutorials search karo,youtube-search
+youtube par interview preparation videos dhundho,youtube-search
+youtube pe placement preparation videos khojo,youtube-search
+youtube par latest music videos search karo,youtube-search
+youtube pe trending songs dhundho,youtube-search
+youtube par new songs khojo,youtube-search
+youtube pe hindi music videos search karo,youtube-search
+youtube par english music videos dhundho,youtube-search
+youtube pe bollywood songs khojo,youtube-search
+youtube par punjabi songs search karo,youtube-search
+youtube pe lofi music videos dhundho,youtube-search
+youtube par remix songs khojo,youtube-search
+youtube pe party songs search karo,youtube-search
+youtube par workout music videos dhundho,youtube-search
+youtube pe romantic songs khojo,youtube-search
+youtube par sad songs search karo,youtube-search
+youtube pe old songs dhundho,youtube-search
+youtube par 90s songs khojo,youtube-search
+youtube pe recipe videos search karo,youtube-search
+youtube par cooking videos dhundho,youtube-search
+youtube pe food recipes khojo,youtube-search
+youtube par indian recipes search karo,youtube-search
+youtube pe healthy recipes dhundho,youtube-search
+youtube par quick recipes khojo,youtube-search
+youtube pe breakfast recipes search karo,youtube-search
+youtube par lunch recipes dhundho,youtube-search
+youtube pe dinner recipes khojo,youtube-search
+youtube par baking videos search karo,youtube-search
+youtube pe cake recipes dhundho,youtube-search
+youtube par street food videos khojo,youtube-search
+youtube pe vegetarian recipes search karo,youtube-search
+youtube par non veg recipes dhundho,youtube-search
+youtube pe funny videos khojo,youtube-search
+youtube par comedy videos search karo,youtube-search
+youtube pe standup comedy videos dhundho,youtube-search
+youtube par prank videos khojo,youtube-search
+youtube pe meme videos search karo,youtube-search
+youtube par roast videos dhundho,youtube-search
+youtube pe viral videos khojo,youtube-search
+youtube par trending videos search karo,youtube-search
+youtube pe short videos dhundho,youtube-search
+youtube par youtube shorts khojo,youtube-search
+youtube pe entertainment videos search karo,youtube-search
+youtube par reaction videos dhundho,youtube-search
+youtube pe blooper videos khojo,youtube-search
+youtube par cartoon videos search karo,youtube-search
+youtube pe workout videos dhundho,youtube-search
+youtube par gym workout videos khojo,youtube-search
+youtube pe home workout videos search karo,youtube-search
+youtube par yoga videos dhundho,youtube-search
+youtube pe meditation videos khojo,youtube-search
+youtube par weight loss videos search karo,youtube-search
+youtube pe fitness tips dhundho,youtube-search
+youtube par cardio workout videos khojo,youtube-search
+youtube pe abs workout videos search karo,youtube-search
+youtube par stretching videos dhundho,youtube-search
+youtube pe exercise videos khojo,youtube-search
+youtube par healthy lifestyle videos search karo,youtube-search
+youtube pe tech reviews dhundho,youtube-search
+youtube par mobile reviews khojo,youtube-search
+youtube pe laptop reviews search karo,youtube-search
+youtube par gadget reviews dhundho,youtube-search
+youtube pe smartphone comparison videos khojo,youtube-search
+youtube par camera reviews search karo,youtube-search
+youtube pe headphone reviews dhundho,youtube-search
+youtube par smartwatch reviews khojo,youtube-search
+youtube pe gaming reviews search karo,youtube-search
+youtube par pc build videos dhundho,youtube-search
+youtube pe tech news videos khojo,youtube-search
+youtube par unboxing videos search karo,youtube-search
+youtube pe study material dhundho,youtube-search
+youtube par exam preparation videos khojo,youtube-search
+youtube pe gate preparation videos search karo,youtube-search
+youtube par upsc preparation videos dhundho,youtube-search
+youtube pe jee preparation videos khojo,youtube-search
+youtube par competitive exam videos search karo,youtube-search
+youtube pe resume tips dhundho,youtube-search
+youtube par interview tips khojo,youtube-search
+youtube pe aptitude videos search karo,youtube-search
+youtube par reasoning videos dhundho,youtube-search
+youtube pe placement guidance videos khojo,youtube-search
+youtube par career guidance videos search karo,youtube-search
+kya tum youtube pe ai tutorials search kar sakte ho,youtube-search
+please youtube pe coding tutorials dhundho,youtube-search
+mere liye youtube pe kuch search karo,youtube-search
+machine learning se related videos dhundho youtube pe,youtube-search
+youtube pe python tutorials khojo,youtube-search
+youtube pe data science videos dhundho,youtube-search
+mujhe youtube pe ai videos dikhao,youtube-search
+mujhe youtube pe cooking videos dikhao,youtube-search
+youtube pe funny videos browse karo,youtube-search
+youtube pe tech videos browse karo,youtube-search
+youtube pe workout videos ke results laao,youtube-search
+youtube pe interview preparation ke results laao,youtube-search
+google pe ai search karo,google-search
+google par artificial intelligence dhundho,google-search
+google pe machine learning search karo,google-search
+google par deep learning dhundho,google-search
+google pe data science search karo,google-search
+google par python tutorials dhundho,google-search
+google pe java tutorials search karo,google-search
+google par c++ tutorials dhundho,google-search
+google pe web development tutorials search karo,google-search
+google par react tutorials dhundho,google-search
+google pe javascript tutorials search karo,google-search
+google par programming questions dhundho,google-search
+google pe coding interview questions search karo,google-search
+google par software engineering topics dhundho,google-search
+google pe latest news search karo,google-search
+google par breaking news dhundho,google-search
+google pe current affairs search karo,google-search
+google par todays headlines dhundho,google-search
+google pe world news search karo,google-search
+google par india news dhundho,google-search
+google pe technology news search karo,google-search
+google par business news dhundho,google-search
+google pe sports news search karo,google-search
+google par stock market news dhundho,google-search
+google pe crypto news search karo,google-search
+google par political news dhundho,google-search
+google pe economic news search karo,google-search
+google par weather updates dhundho,google-search
+google pe todays weather search karo,google-search
+google par current weather in delhi dhundho,google-search
+google pe weather forecast search karo,google-search
+google par weekly weather report dhundho,google-search
+google pe temperature today search karo,google-search
+google par rain forecast dhundho,google-search
+google pe weather news search karo,google-search
+google par travel places dhundho,google-search
+google pe tourist places search karo,google-search
+google par places to visit near me dhundho,google-search
+google pe best travel destinations search karo,google-search
+google par hill stations in india dhundho,google-search
+google pe beach destinations search karo,google-search
+google par weekend trip places dhundho,google-search
+google pe famous places in india search karo,google-search
+google par international travel places dhundho,google-search
+google pe nearest restaurants search karo,google-search
+google par best restaurants near me dhundho,google-search
+google pe food places near me search karo,google-search
+google par cafes near me dhundho,google-search
+google pe street food near me search karo,google-search
+google par vegetarian restaurants near me dhundho,google-search
+google pe non veg restaurants near me search karo,google-search
+google par best pizza places near me dhundho,google-search
+google pe exam syllabus search karo,google-search
+google par college rankings dhundho,google-search
+google pe best engineering colleges search karo,google-search
+google par university rankings dhundho,google-search
+google pe competitive exam syllabus search karo,google-search
+google par gate syllabus dhundho,google-search
+google pe upsc syllabus search karo,google-search
+google par jee syllabus dhundho,google-search
+google pe study material search karo,google-search
+google par online courses dhundho,google-search
+google pe free learning resources search karo,google-search
+google par placement preparation material dhundho,google-search
+google pe software jobs search karo,google-search
+google par it jobs dhundho,google-search
+google pe fresher jobs search karo,google-search
+google par internship opportunities dhundho,google-search
+google pe work from home jobs search karo,google-search
+google par remote jobs dhundho,google-search
+google pe government jobs search karo,google-search
+google par private jobs dhundho,google-search
+google pe job vacancies near me search karo,google-search
+google par company openings dhundho,google-search
+google pe best laptop under 50000 search karo,google-search
+google par best mobile phones dhundho,google-search
+google pe latest smartphones search karo,google-search
+google par gaming laptops dhundho,google-search
+google pe budget laptops search karo,google-search
+google par best headphones dhundho,google-search
+google pe best smartwatch search karo,google-search
+google par gadget reviews dhundho,google-search
+google pe product comparisons search karo,google-search
+google par health tips dhundho,google-search
+google pe fitness tips search karo,google-search
+google par weight loss tips dhundho,google-search
+google pe healthy diet tips search karo,google-search
+google par yoga benefits dhundho,google-search
+google pe meditation techniques search karo,google-search
+google par mental health tips dhundho,google-search
+google pe home workout plans search karo,google-search
+kya tum google pe ai search kar sakte ho,google-search
+please google pe latest news search karo,google-search
+google pe python tutorials dhundho,google-search
+google pe machine learning topics khojo,google-search
+mujhe google pe current affairs dikhao,google-search
+google pe travel places browse karo,google-search
+google pe stock market ki information laao,google-search
+google pe weather updates check karo,google-search
+mere liye google pe kuch search karo,google-search
+instagram kholo,instagram-open
+instagram launch karo,instagram-open
+instagram shuru karo,instagram-open
+instagram pe jao,instagram-open
+instagram app kholo,instagram-open
+instagram app launch karo,instagram-open
+instagram app shuru karo,instagram-open
+mujhe instagram pe le chalo,instagram-open
+mera instagram kholo,instagram-open
+mera instagram account kholo,instagram-open
+insta kholo,instagram-open
+insta launch karo,instagram-open
+insta shuru karo,instagram-open
+insta pe jao,instagram-open
+mujhe insta pe le chalo,instagram-open
+mera insta kholo,instagram-open
+please instagram kholo,instagram-open
+kya tum instagram khol sakte ho,instagram-open
+mere liye instagram kholo,instagram-open
+instagram stories kholo,instagram-open
+instagram pe stories kholo,instagram-open
+instagram stories dikhao,instagram-open
+meri instagram stories kholo,instagram-open
+instagram reels kholo,instagram-open
+instagram reels dikhao,instagram-open
+instagram pe reels kholo,instagram-open
+instagram feed kholo,instagram-open
+instagram feed dikhao,instagram-open
+mujhe instagram feed pe le chalo,instagram-open
+arey instagram kholo,instagram-open
+abhi instagram kholo,instagram-open
+abhi instagram launch karo,instagram-open
+abhi instagram shuru karo,instagram-open
+instagram application kholo,instagram-open
+instagram application launch karo,instagram-open
+instagram application shuru karo,instagram-open
+social media instagram kholo,instagram-open
+social app instagram kholo,instagram-open
+mera instagram profile kholo,instagram-open
+mera instagram page kholo,instagram-open
+mere instagram profile pe jao,instagram-open
+instagram profile kholo,instagram-open
+mujhe mere instagram account pe le chalo,instagram-open
+main instagram kholna chahta hu,instagram-open
+mujhe instagram kholna hai,instagram-open
+main instagram check karna chahta hu,instagram-open
+main instagram pe jana chahta hu,instagram-open
+mujhe instagram kholne mein madad karo,instagram-open
+instagram open karo,instagram-open
+insta app kholo,instagram-open
+instagram app open karo,instagram-open
+facebook kholo,facebook-open
+facebook launch karo,facebook-open
+facebook shuru karo,facebook-open
+facebook pe jao,facebook-open
+facebook app kholo,facebook-open
+facebook app launch karo,facebook-open
+facebook app shuru karo,facebook-open
+mujhe facebook pe le chalo,facebook-open
+mera facebook kholo,facebook-open
+mera facebook account kholo,facebook-open
+fb kholo,facebook-open
+fb launch karo,facebook-open
+fb shuru karo,facebook-open
+fb pe jao,facebook-open
+mujhe fb pe le chalo,facebook-open
+mera fb kholo,facebook-open
+please facebook kholo,facebook-open
+kya tum facebook khol sakte ho,facebook-open
+mere liye facebook kholo,facebook-open
+facebook page kholo,facebook-open
+mera facebook page kholo,facebook-open
+facebook profile kholo,facebook-open
+mera facebook profile kholo,facebook-open
+facebook feed kholo,facebook-open
+facebook feed dikhao,facebook-open
+mujhe facebook feed pe le chalo,facebook-open
+facebook ka home page kholo,facebook-open
+arey facebook kholo,facebook-open
+abhi facebook kholo,facebook-open
+abhi facebook launch karo,facebook-open
+abhi facebook shuru karo,facebook-open
+facebook application kholo,facebook-open
+facebook application launch karo,facebook-open
+facebook application shuru karo,facebook-open
+social media facebook kholo,facebook-open
+social app facebook kholo,facebook-open
+mera facebook profile kholo,facebook-open
+mere facebook account page kholo,facebook-open
+mere facebook profile pe jao,facebook-open
+mujhe mere facebook account pe le chalo,facebook-open
+main facebook kholna chahta hu,facebook-open
+mujhe facebook kholna hai,facebook-open
+main facebook check karna chahta hu,facebook-open
+main facebook pe jana chahta hu,facebook-open
+mujhe facebook kholne mein madad karo,facebook-open
+facebook open karo,facebook-open
+fb open karo,facebook-open
+fb app kholo,facebook-open
+fb app launch karo,facebook-open
+fb app shuru karo,facebook-open
+calculator kholo,calculator-open
+calculator launch karo,calculator-open
+calculator shuru karo,calculator-open
+calculator app kholo,calculator-open
+calculator app launch karo,calculator-open
+calculator app shuru karo,calculator-open
+mujhe calculator pe le chalo,calculator-open
+calc kholo,calculator-open
+calc launch karo,calculator-open
+calc shuru karo,calculator-open
+calc app kholo,calculator-open
+calc app launch karo,calculator-open
+calc app shuru karo,calculator-open
+calc open karo,calculator-open
+arey calculator kholo,calculator-open
+please calculator kholo,calculator-open
+kya tum calculator khol sakte ho,calculator-open
+mere liye calculator kholo,calculator-open
+abhi calculator kholo,calculator-open
+abhi calculator launch karo,calculator-open
+main calculator kholna chahta hu,calculator-open
+mujhe calculator kholna hai,calculator-open
+main calculator use karna chahta hu,calculator-open
+mujhe calculator chahiye,calculator-open
+mujhe calculator kholne mein madad karo,calculator-open
+calculator application kholo,calculator-open
+calculator application launch karo,calculator-open
+calculator application shuru karo,calculator-open
+system calculator kholo,calculator-open
+default calculator kholo,calculator-open
+please calculator shuru karo,calculator-open
+please calculator launch karo,calculator-open
+calculator open karo,calculator-open
+calculator app open karo,calculator-open
+calc open karo,calculator-open
+calc app open karo,calculator-open
+aaj mausam kaisa hai,weather-show
+aaj ka mausam kya hai,weather-show
+abhi mausam kaisa hai,weather-show
+abhi ka mausam kya hai,weather-show
+aaj mausam kesa hai,weather-show
+abhi mausam kesa hai,weather-show
+mujhe mausam batao,weather-show
+mujhe mausam dikhao,weather-show
+mujhe weather update batao,weather-show
+current weather update batao,weather-show
+weather update please batao,weather-show
+mujhe weather update do,weather-show
+weather update share karo,weather-show
+abhi weather status kya hai,weather-show
+aaj mausam kaise hai,weather-show
+abhi mausam kaise hai,weather-show
+kya aaj garmi hai,weather-show
+kya aaj thand hai,weather-show
+kya aaj barish ho rahi hai,weather-show
+aaj kis tarah ka mausam hai,weather-show
+arey aaj mausam kaisa hai,weather-show
+kya tum mujhe mausam bata sakte ho,weather-show
+please mujhe mausam batao,weather-show
+mere liye weather check karo,weather-show
+aaj ka weather,weather-show
+abhi ka weather,weather-show
+aaj ke din ka mausam,weather-show
+current weather,weather-show
+weather update,weather-show
+abhi time kya hai,get-time
+time kya hai,get-time
+mujhe current time batao,get-time
+mujhe time batao,get-time
 current time,get-time
-what's the time,get-time
-time please,get-time
-can you tell me the time,get-time
-show me the time,get-time
-
-what's today's date,get-date
-tell me the date,get-date
+time please batao,get-time
+mujhe time dikhao,get-time
+kya tum mujhe time bata sakte ho,get-time
+arey kitne baje hain,get-time
+kya current time hai,get-time
+mujhe batao time kya hai,get-time
+kya tum mujhe current time bata sakte ho,get-time
+mujhe current time dikhao,get-time
+please mujhe time batao,get-time
+please mujhe time dikhao,get-time
+abhi ka time,get-time
+abhi current time,get-time
+time batao,get-time
+time dikhao,get-time
+time get karo,get-time
+kitne baje hain abhi,get-time
+kya tum mujhe abhi ka time bata sakte ho,get-time
+exact time kya hai,get-time
+mujhe abhi ka time batao,get-time
+mujhe exact time dikhao,get-time
+time,get-time
+current time,get-time
+time kya hai,get-time
+current time get karo,get-time
+aaj ki date kya hai,get-date
+mujhe date batao,get-date
 current date,get-date
-what date is today,get-date
-show today's date,get-date
-today's date please,get-date
-
-what day is today,get-day
-which day is it,get-day
-tell me today's day,get-day
+aaj konsi date hai,get-date
+aaj ki date dikhao,get-date
+aaj ki date please batao,get-date
+arey aaj ki date kya hai,get-date
+kya tum mujhe aaj ki date bata sakte ho,get-date
+please mujhe aaj ki date batao,get-date
+mujhe current date dikhao,get-date
+current date kya hai,get-date
+please mujhe aaj ki date dikhao,get-date
+mujhe date please batao,get-date
+aaj ki date,get-date
+current date,get-date
+date dikhao,get-date
+aaj ki date get karo,get-date
+date abhi,get-date
+aaj konsi date hai,get-date
+mujhe exact date batao,get-date
+mujhe aaj ki date dikhao,get-date
+abhi date kya hai,get-date
+aaj kaun sa din hai,get-day
+kaun sa din hai,get-day
+mujhe aaj ka din batao,get-day
 current day,get-day
-what day is it today,get-day
-
-what month is it,get-month
-which month are we in,get-month
-tell me the current month,get-month
+aaj din kya hai,get-day
+arey kaun sa din hai,get-day
+kya tum mujhe bata sakte ho aaj kaun sa din hai,get-day
+please mujhe aaj ka din batao,get-day
+aaj please kaun sa din hai,get-day
+aaj week ka kaun sa din hai,get-day
+please mujhe aaj ka din dikhao,get-day
+mujhe din please batao,get-day
+aaj,get-day
+current day,get-day
+day dikhao,get-day
+day abhi,get-day
+day aaj,get-day
+kya tum mujhe aaj ka din bata sakte ho,get-day
+please mujhe aaj ka din dikhao,get-day
+kaun sa weekday hai,get-day
+aaj kaun sa weekday hai,get-day
+mujhe weekday batao,get-day
+mujhe weekday dikhao,get-day
+aaj week ka kaun sa din hai,get-day
+kaun sa mahina chal raha hai,get-month
+kaun sa mahina hai,get-month
+abhi kaun sa mahina hai,get-month
+mujhe current month batao,get-month
 current month,get-month
-what is this month,get-month
-
-who invented you,general
-who created you,general
-tell me a fact,general
-tell me something interesting,general
-what is ai,general
-what is artificial intelligence,general
-how does machine learning work,general
-explain ml,general
-explain ai,general
-tell me about technology,general
-
+yeh kaun sa mahina hai,get-month
+arey kaun sa mahina hai,get-month
+kya tum mujhe current month bata sakte ho,get-month
+please mujhe current month batao,get-month
+abhi kaun sa mahina hai,get-month
+yeh mahina kaun sa hai,get-month
+please mujhe month dikhao,get-month
+kya tum mujhe month dikha sakte ho,get-month
+mujhe month please batao,get-month
+month abhi,get-month
+current month,get-month
+month dikhao,get-month
+month,get-month
+kya tum mujhe current month bata sakte ho,get-month
+please mujhe month dikhao,get-month
+yeh mahina ka naam kya hai,get-month
+mujhe batao kaun sa mahina hai,get-month
+mujhe current month dikhao,get-month
+abhi hum kaun se mahine mein hain,get-month
+tumhe kisne banaya,general
+tumhara creator kaun hai,general
+tumhe kisne invent kiya,general
+tumhe kisne develop kiya,general
+mujhe batao tumhe kisne banaya,general
+tumhe kisne design kiya,general
+tumhe kisne build kiya,general
+kya tum mujhe bata sakte ho tumhe kisne banaya,general
+main janna chahta hu tumhe kisne banaya,general
+ai kya hai,general
+artificial intelligence kya hai,general
+ai explain karo,general
+machine learning kya hai,general
+machine learning explain karo,general
+deep learning kya hai,general
+deep learning explain karo,general
+mujhe ai ke bare mein batao,general
+mujhe machine learning ke bare mein batao,general
+artificial intelligence kaise kaam karta hai,general
+machine learning kaise kaam karti hai,general
+neural network kya hai,general
+neural networks explain karo,general
+natural language processing kya hai,general
+mujhe nlp ke bare mein batao,general
+computer vision kya hai,general
+mujhe deep learning algorithms ke bare mein batao,general
+supervised learning kaise kaam karta hai,general
+unsupervised learning kaise kaam karta hai,general
+ai applications kya hain,general
+mujhe ek fact batao,general
+mujhe kuch interesting batao,general
+mujhe ek fun fact do,general
+ek interesting fact share karo,general
+main ek random fact janna chahta hu,general
+kya tum mujhe kuch interesting bata sakte ho,general
+mujhe kuch fun batao,general
+mujhe ek interesting fact do,general
+ek random fact share karo,general
+mujhe ek science fact batao,general
+mujhe ek history fact batao,general
+mujhe ek amazing fact batao,general
+mujhe space ke bare mein ek fact do,general
+mujhe animals ke bare mein ek fact do,general
+tumhara naam kya hai,general
+tum kaise ho,general
+tum kaise kar rahe ho,general
+tum kya kar sakte ho,general
+tumhari features kya hain,general
+kya tumhara naam hai,general
+tum kaun ho,general
+tum kahan rehte ho,general
+tum kitne saal ke ho,general
+mujhe tumhare bare mein batao,general
+apna introduction do,general
+tumhara purpose kya hai,general
+tumhari job kya hai,general
+tum kya ho,general
+blockchain kya hai,general
+blockchain explain karo,general
+cryptocurrency kya hai,general
+mujhe bitcoin ke bare mein batao,general
+cloud computing kya hai,general
+cloud computing explain karo,general
+internet of things kya hai,general
+mujhe iot ke bare mein batao,general
+quantum computing kya hai,general
+quantum computing explain karo,general
+mujhe technology ke bare mein batao,general
+data science kya hai,general
+data science explain karo,general
+python programming kya hai,general
+web development kya hai,general
+sabse lambi building kaun si hai,general
+sabse ameer aadmi kaun hai,general
+mujhe elon musk ke bare mein batao,general
+mujhe india ke bare mein batao,general
+india ki population kitni hai,general
+light ki speed kitni hai,general
+mujhe space ke bare mein batao,general
+universe kya hai,general
+mujhe mars ke bare mein batao,general
+earth kitni badi hai,general
+gravity kisne discover ki,general
+telephone kisne invent kiya,general
+python kab create hua,general
+machine intelligence kya hai,general
+mujhe solar system ke bare mein batao,general
