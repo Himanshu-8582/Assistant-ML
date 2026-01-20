@@ -1,4 +1,5 @@
 import axios from "axios";
+import { response } from "express";
 
 
 const identifyIntent = async (command) => {
@@ -21,11 +22,91 @@ const context = async (command) => {
 const gemeniResponse = async (command,assistantName,userName) => {
     try {
       const apiURL = process.env.GEMINI_API_URL;
-      
+
       const intentResult = await identifyIntent(command);
       // console.log(intentResult);
       // const contextResponse = await context(command);
 
+      // const now = new Date();
+
+      // // Time
+      // if (intentResult.intent === "get-time") {
+      //   const time = now.toLocaleTimeString();
+      //   return {
+      //     type: intentResult.intent,
+      //     userInput: command,
+      //     response: `Current time is ${time}`,
+      //   };
+      // }
+
+      // // Date
+      // if (intentResult.intent === "get-date") {
+      //   const date = now.toLocaleDateString();
+      //   return {
+      //     type: intentResult.intent,
+      //     userInput: command,
+      //     response: `Today's date is ${date}`,
+      //   };
+      // }
+
+      // // for getMonth
+      // if (intentResult.intent === "get-month") {
+      //   const month = now.toLocaleString("default", { month: "long" });
+      //   return {
+      //     type: intentResult.intent,
+      //     userInput: command,
+      //     response: `Current month is ${month}`,
+      //   };
+      // }
+
+      // // For Youtube
+      // if (
+      //   intentResult.intent === "youtube-search" ||
+      //   intentResult.intent === "youtube-play"
+      // ) {
+      //   const contextAwareness = await context(command);
+      //   return {
+      //     type: intentResult.intent,
+      //     userInput: contextAwareness,
+      //     response: `Playing ${contextAwareness} on youtube`,
+      //   };
+      // }
+
+      // // Google
+      // if (intentResult.intent === "google-search") {
+      //   const contextAwareness = await context(command);
+      //   return {
+      //     type: intentResult.intent,
+      //     userInput: contextAwareness,
+      //     response: `Searching for ${contextAwareness} on Google`,
+      //   };
+      // }
+      // // INSTAGRAM
+      // if (intentResult.intent === "instagram-open") {
+      //   return {
+      //     type: intentResult.intent,
+      //     userInput: command,
+      //     response: "Opening Instagram",
+      //   };
+      // }
+
+      // // FACEBOOK
+      // if (intentResult.intent === "facebook-open") {
+      //   return {
+      //     type: intentResult.intent,
+      //     userInput: command,
+      //     response: "Opening Facebook",
+      //   };
+      // }
+
+      // CALCULATOR
+      if (intentResult.intent === "calculator-open") {
+        return {
+          type: intentResult.intent,
+          userInput: command,
+          response: "Opening Calculator",
+        };
+      }
 
 
 
@@ -33,26 +114,9 @@ const gemeniResponse = async (command,assistantName,userName) => {
 
 
 
+      
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-        const prompt = `you are a virtual assistant named ${assistantName} created by ${userName}.
+      const prompt = `you are a virtual assistant named ${assistantName} created by ${userName}.
         you are not google. You will now behave like a voice-enabled assistant.
         Your task is to understand the user's natural language input and respond with a json object like this:
         {   
@@ -79,22 +143,23 @@ const gemeniResponse = async (command,assistantName,userName) => {
             now your userInput- ${command}
         `;
 
-        const result = await axios.post(
-      apiURL,
-      {
-        contents: [
-          {
-            parts: [{ text: prompt }],
-          },
-        ],
-      },
-      {
-        headers: {
-          "Content-Type": "application/json",
+      const result = await axios.post(
+        apiURL,
+        {
+          contents: [
+            {
+              parts: [{ text: prompt }],
+            },
+          ],
         },
-      }
-    );
-        return result.data;
+        {
+          headers: {
+            "Content-Type": "application/json",
+          },
+        },
+      );
+
+      return result.data;
     } catch (error) {
         console.log(error);
     }

@@ -55,7 +55,7 @@ export const askToAssistant = async (req, res) => {
         // console.log("UserName:", userName, "AssistantName:", assistantName);
 
         const result = await gemeniResponse(command, assistantName, userName);
-        // console.log("Gemini raw result:", result);
+        console.log("Gemini raw result:", result);
 
         
         // Extract text safely

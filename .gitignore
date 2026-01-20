@@ -1,2 +1,4 @@
 .env
 node_modules
+Context-aware/models/entity_model.pth
+*.pth
