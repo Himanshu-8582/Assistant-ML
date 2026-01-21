@@ -1,5 +1,4 @@
 import axios from "axios";
-import { response } from "express";
 
 
 const identifyIntent = async (command) => {
@@ -7,12 +6,12 @@ const identifyIntent = async (command) => {
     text: command
   });
 
-  // console.log('Intent', res);
+  console.log('Intent', res);
   return res.data; 
 };
 
 const context = async (command) => {
-  const res = await axios.post("http://127.0.0.1:8000/extract", {
+  const res = await axios.post("http://127.0.0.1:8001/extract", {
     text: command
   });
   console.log('Entity', res.data);
@@ -24,80 +23,89 @@ const gemeniResponse = async (command,assistantName,userName) => {
       const apiURL = process.env.GEMINI_API_URL;
 
       const intentResult = await identifyIntent(command);
-      // console.log(intentResult);
-      // const contextResponse = await context(command);
+      console.log(intentResult);
 
-      // const now = new Date();
+      const now = new Date();
 
-      // // Time
-      // if (intentResult.intent === "get-time") {
-      //   const time = now.toLocaleTimeString();
-      //   return {
-      //     type: intentResult.intent,
-      //     userInput: command,
-      //     response: `Current time is ${time}`,
-      //   };
-      // }
+      // Time
+      if (intentResult.intent === "get-time") {
+        const time = now.toLocaleTimeString();
+        return {
+          type: intentResult.intent,
+          userInput: command,
+          response: `Current time is ${time}`,
+        };
+      }
 
-      // // Date
-      // if (intentResult.intent === "get-date") {
-      //   const date = now.toLocaleDateString();
-      //   return {
-      //     type: intentResult.intent,
-      //     userInput: command,
-      //     response: `Today's date is ${date}`,
-      //   };
-      // }
+      // Day
+      if (intentResult.intent === "get-day") {
+        const day = now.toLocaleDateString("en-US", { weekday: "long" });
+        return {
+          type: intentResult.intent,
+          userInput: command,
+          response: `Current time is ${day}`,
+        };
+      }
 
-      // // for getMonth
-      // if (intentResult.intent === "get-month") {
-      //   const month = now.toLocaleString("default", { month: "long" });
-      //   return {
-      //     type: intentResult.intent,
-      //     userInput: command,
-      //     response: `Current month is ${month}`,
-      //   };
-      // }
+      // Date
+      if (intentResult.intent === "get-date") {
+        const date = now.toLocaleDateString();
+        return {
+          type: intentResult.intent,
+          userInput: command,
+          response: `Today's date is ${date}`,
+        };
+      }
 
-      // // For Youtube
-      // if (
-      //   intentResult.intent === "youtube-search" ||
-      //   intentResult.intent === "youtube-play"
-      // ) {
-      //   const contextAwareness = await context(command);
-      //   return {
-      //     type: intentResult.intent,
-      //     userInput: contextAwareness,
-      //     response: `Playing ${contextAwareness} on youtube`,
-      //   };
-      // }
+      // for getMonth
+      if (intentResult.intent === "get-month") {
+        const month = now.toLocaleString("default", { month: "long" });
+        return {
+          type: intentResult.intent,
+          userInput: command,
+          response: `Current month is ${month}`,
+        };
+      }
 
-      // // Google
-      // if (intentResult.intent === "google-search") {
-      //   const contextAwareness = await context(command);
-      //   return {
-      //     type: intentResult.intent,
-      //     userInput: contextAwareness,
-      //     response: `Searching for ${contextAwareness} on Google`,
-      //   };
-      // }
-      // // INSTAGRAM
-      // if (intentResult.intent === "instagram-open") {
-      //   return {
-      //     type: intentResult.intent,
-      //     userInput: command,
-      //     response: "Opening Instagram",
-      //   };
-      // }
+      // For Youtube
+      if (
+        intentResult.intent === "youtube-search" ||
+        intentResult.intent === "youtube-play"
+      ) {
+        const contextAwareness = await context(command);
+        return {
+          type: intentResult.intent,
+          userInput: contextAwareness.extracted_entity,
+          response: `Playing ${contextAwareness.extracted_entity} on youtube`,
+        };
+      }
 
-      // // FACEBOOK
-      // if (intentResult.intent === "facebook-open") {
-      //   return {
-      //     type: intentResult.intent,
-      //     userInput: command,
-      //     response: "Opening Facebook",
-      //   };
-      // }
+      // Google
+      if (intentResult.intent === "google-search") {
+        const contextAwareness = await context(command);
+        return {
+          type: intentResult.intent,
+          userInput: contextAwareness.extracted_entity,
+          response: `Searching for ${contextAwareness.extracted_entity} on Google`,
+        };
+      }
+      // INSTAGRAM
+      if (intentResult.intent === "instagram-open") {
+        return {
+          type: intentResult.intent,
+          userInput: command,
+          response: "Opening Instagram",
+        };
+      }
+
+      // FACEBOOK
+      if (intentResult.intent === "facebook-open") {
+        return {
+          type: intentResult.intent,
+          userInput: command,
+          response: "Opening Facebook",
+        };
+      }
 
       // CALCULATOR
       if (intentResult.intent === "calculator-open") {

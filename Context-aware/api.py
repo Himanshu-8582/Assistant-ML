@@ -214,4 +214,4 @@ if __name__ == "__main__":
 
 
 
-    # run command :- python -m uvicorn api:app --reload
+    # run command :- python -m uvicorn api:app --reload --port 8001
