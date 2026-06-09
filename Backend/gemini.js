@@ -1,130 +1,121 @@
 import axios from "axios";
 
-
 const identifyIntent = async (command) => {
-  const res = await axios.post("http://127.0.0.1:8000/predict-intent", {
-    text: command
+  const res = await axios.post("http://127.0.0.1:8002/predict-intent", {
+    text: command,
   });
 
-  console.log('Intent', res);
-  return res.data; 
+  console.log("Intent", res);
+  return res.data;
 };
 
 const context = async (command) => {
   const res = await axios.post("http://127.0.0.1:8001/extract", {
-    text: command
+    text: command,
   });
-  console.log('Entity', res.data);
-  return res.data; 
+  console.log("Entity", res.data);
+  return res.data;
 };
 
-const gemeniResponse = async (command,assistantName,userName) => {
-    try {
-      const apiURL = process.env.GEMINI_API_URL;
+const gemeniResponse = async (command, assistantName, userName) => {
+  try {
+    const apiURL = process.env.GEMINI_API_URL;
 
-      const intentResult = await identifyIntent(command);
-      console.log(intentResult);
+    const intentResult = await identifyIntent(command);
+    console.log(intentResult);
 
-      const now = new Date();
+    const now = new Date();
 
-      // Time
-      if (intentResult.intent === "get-time") {
-        const time = now.toLocaleTimeString();
-        return {
-          type: intentResult.intent,
-          userInput: command,
-          response: `Current time is ${time}`,
-        };
-      }
+    // Time
+    if (intentResult.intent === "get-time") {
+      const time = now.toLocaleTimeString();
+      return {
+        type: intentResult.intent,
+        userInput: command,
+        response: `Current time is ${time}`,
+      };
+    }
 
-      // Day
-      if (intentResult.intent === "get-day") {
-        const day = now.toLocaleDateString("en-US", { weekday: "long" });
-        return {
-          type: intentResult.intent,
-          userInput: command,
-          response: `Current time is ${day}`,
-        };
-      }
+    // Day
+    if (intentResult.intent === "get-day") {
+      const day = now.toLocaleDateString("en-US", { weekday: "long" });
+      return {
+        type: intentResult.intent,
+        userInput: command,
+        response: `Current time is ${day}`,
+      };
+    }
 
-      // Date
-      if (intentResult.intent === "get-date") {
-        const date = now.toLocaleDateString();
-        return {
-          type: intentResult.intent,
-          userInput: command,
-          response: `Today's date is ${date}`,
-        };
-      }
+    // Date
+    if (intentResult.intent === "get-date") {
+      const date = now.toLocaleDateString();
+      return {
+        type: intentResult.intent,
+        userInput: command,
+        response: `Today's date is ${date}`,
+      };
+    }
 
-      // for getMonth
-      if (intentResult.intent === "get-month") {
-        const month = now.toLocaleString("default", { month: "long" });
-        return {
-          type: intentResult.intent,
-          userInput: command,
-          response: `Current month is ${month}`,
-        };
-      }
+    // for getMonth
+    if (intentResult.intent === "get-month") {
+      const month = now.toLocaleString("default", { month: "long" });
+      return {
+        type: intentResult.intent,
+        userInput: command,
+        response: `Current month is ${month}`,
+      };
+    }
 
-      // For Youtube
-      if (
-        intentResult.intent === "youtube-search" ||
-        intentResult.intent === "youtube-play"
-      ) {
-        const contextAwareness = await context(command);
-        return {
-          type: intentResult.intent,
-          userInput: contextAwareness.extracted_entity,
-          response: `Playing ${contextAwareness.extracted_entity} on youtube`,
-        };
-      }
+    // For Youtube
+    if (
+      intentResult.intent === "youtube-search" ||
+      intentResult.intent === "youtube-play"
+    ) {
+      const contextAwareness = await context(command);
+      return {
+        type: intentResult.intent,
+        userInput: contextAwareness.extracted_entity,
+        response: `Playing ${contextAwareness.extracted_entity} on youtube`,
+      };
+    }
 
-      // Google
-      if (intentResult.intent === "google-search") {
-        const contextAwareness = await context(command);
-        return {
-          type: intentResult.intent,
-          userInput: contextAwareness.extracted_entity,
-          response: `Searching for ${contextAwareness.extracted_entity} on Google`,
-        };
-      }
-      // INSTAGRAM
-      if (intentResult.intent === "instagram-open") {
-        return {
-          type: intentResult.intent,
-          userInput: command,
-          response: "Opening Instagram",
-        };
-      }
+    // Google
+    if (intentResult.intent === "google-search") {
+      const contextAwareness = await context(command);
+      return {
+        type: intentResult.intent,
+        userInput: contextAwareness.extracted_entity,
+        response: `Searching for ${contextAwareness.extracted_entity} on Google`,
+      };
+    }
+    // INSTAGRAM
+    if (intentResult.intent === "instagram-open") {
+      return {
+        type: intentResult.intent,
+        userInput: command,
+        response: "Opening Instagram",
+      };
+    }
 
-      // FACEBOOK
-      if (intentResult.intent === "facebook-open") {
-        return {
-          type: intentResult.intent,
-          userInput: command,
-          response: "Opening Facebook",
-        };
-      }
+    // FACEBOOK
+    if (intentResult.intent === "facebook-open") {
+      return {
+        type: intentResult.intent,
+        userInput: command,
+        response: "Opening Facebook",
+      };
+    }
 
-      // CALCULATOR
-      if (intentResult.intent === "calculator-open") {
-        return {
-          type: intentResult.intent,
-          userInput: command,
-          response: "Opening Calculator",
-        };
-      }
+    // CALCULATOR
+    if (intentResult.intent === "calculator-open") {
+      return {
+        type: intentResult.intent,
+        userInput: command,
+        response: "Opening Calculator",
+      };
+    }
 
-
-
-
-
-
-
-      
-
-      const prompt = `you are a virtual assistant named ${assistantName} created by ${userName}.
+    const prompt = `you are a virtual assistant named ${assistantName} created by ${userName}.
         you are not google. You will now behave like a voice-enabled assistant.
         Your task is to understand the user's natural language input and respond with a json object like this:
         {   
@@ -151,26 +142,26 @@ const gemeniResponse = async (command,assistantName,userName) => {
             now your userInput- ${command}
         `;
 
-      const result = await axios.post(
-        apiURL,
-        {
-          contents: [
-            {
-              parts: [{ text: prompt }],
-            },
-          ],
-        },
-        {
-          headers: {
-            "Content-Type": "application/json",
+    const result = await axios.post(
+      apiURL,
+      {
+        contents: [
+          {
+            parts: [{ text: prompt }],
           },
+        ],
+      },
+      {
+        headers: {
+          "Content-Type": "application/json",
         },
-      );
+      },
+    );
 
-      return result.data;
-    } catch (error) {
-        console.log(error);
-    }
-}
+    return result.data;
+  } catch (error) {
+    console.log(error);
+  }
+};
 
 export default gemeniResponse;
